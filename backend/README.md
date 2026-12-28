@@ -34,7 +34,7 @@ src/
 | Module | Status |
 |---|---|
 | Foundation | Implemented (testing) |
-| 1 Auth & Users | Not Started |
+| 1 Auth & Users | In Progress — Student registration implemented |
 | 2 Event Discovery | Not Started |
 | 3 Event Creation & Approval (+ Clubs) | Not Started |
 | 4 Registration | Not Started |
