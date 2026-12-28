@@ -33,7 +33,7 @@ src/
 ## Module progress
 | Module | Status |
 |---|---|
-| Foundation | Implemented (needs testing) |
+| Foundation | Implemented (testing) |
 | 1 Auth & Users | Not Started |
 | 2 Event Discovery | Not Started |
 | 3 Event Creation & Approval (+ Clubs) | Not Started |
