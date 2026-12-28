@@ -19,7 +19,10 @@ const allowedOrigins = env.corsOrigin
 app.use(
   cors({
     origin(origin, callback) {
-      if (!origin || allowedOrigins.includes(origin)) {
+      const isVercelOrigin =
+        /^https:\/\/([a-z0-9-]+\.)*[a-z0-9-]+\.vercel\.app$/i.test(origin || "");
+
+      if (!origin || allowedOrigins.includes(origin) || isVercelOrigin) {
         callback(null, true);
         return;
       }

@@ -5,7 +5,7 @@
 1. Import the repository as a Render Blueprint.
 2. Render will use [render.yaml](render.yaml).
 3. Set `MONGODB_URI` to a reachable MongoDB Atlas connection string.
-4. Set `CORS_ORIGIN` to the exact Vercel frontend URL.
+4. Set `CORS_ORIGIN` to the exact Vercel frontend URL. Vercel `*.vercel.app` origins are also accepted.
 5. Render will manage `JWT_SECRET` and expose `https://<service-name>.onrender.com`.
 6. Verify `https://<service-name>.onrender.com/api/health`.
 
